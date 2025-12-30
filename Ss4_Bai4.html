@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  <script>
+    let numbera=+prompt("Nhập vào số a:");
+    if(numbera===0){
+      alert("Đây không phải phương trình bậc hai");
+    }
+    else{
+      let numberb=+prompt("Nhập vào số b:");
+    let numberc=+prompt("Nhập vào số c:");
+    let delta=numberb*numberb-4*numbera*numberc;
+    if(delta<0){
+      alert("Phương trình vô nghiệm");
+    } else if(delta==0){
+      let x=-numberb/(2*numbera);
+      alert("Phương trình có nghiệm kép: x1=x2=" + x);
+    } else{
+      let x1=(-numberb+Math.sqrt(delta))/(2*numbera);
+      let x2=(-numberb-Math.sqrt(delta))/(2*numbera);
+      alert("Phương trình có 2 nghiệm phân biệt: " + "x1=" + x1 + ", x2=" + x2);
+    }}
+  </script>
+</body>
+</html>

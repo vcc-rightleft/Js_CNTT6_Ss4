@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Gộp dòng lệnh</title>
+</head>
+<body>
+  <script>
+    for (let i = 1; i <= 10; i++) {
+        console.log(
+            "%cMàu sắc ngẫu nhiên", 
+            `color: rgb(${Math.floor(Math.random()*256)}, ${Math.floor(Math.random()*256)}, ${Math.floor(Math.random()*256)});`
+        );
+    } 
+  </script>
+</body>
+</html>

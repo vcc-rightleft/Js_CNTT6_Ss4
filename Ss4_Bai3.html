@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  <script>
+    let pass=123456;
+    let input;
+    do{
+      input = prompt("Nhập mật khẩu:");
+      input = Number(input);
+      if(input!==pass){
+        alert("Mật khẩu sai, vui lòng nhập lại!");
+      }
+    }while(input!==pass);
+    alert("Đăng nhập thành công!");
+  </script>
+</body>
+</html>

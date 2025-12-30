@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  <script>
+    let tienbandau =+prompt("Nhập số tiền ban đầu của bạn:");
+    let laisuat=+prompt("Nhập lãi suất hàng tháng (theo %):")/100;
+    let sothang=+prompt("Nhập số tháng gửi tiết kiệm:");
+    let tienlai=laisuat*sothang;
+    let tongtien=tienbandau+(tienlai*sothang);
+    alert("Số tiền lãi sau "+sothang+" tháng là: "+tienlai*sothang+" VNĐ"+"\n"+"Tổng số tiền sau "+sothang+" tháng là: "+tongtien+" VNĐ");
+  </script>
+</body>
+</html>
